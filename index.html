@@ -1,15 +1,238 @@
-
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About M1ku_a12</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>About M1ku_a12</title>
+  <meta name="description" content="M1ku_a12 的小天地：关于我、依见 Widgets-for-Tianyi 项目、碎碎念与联系方式。">
+  <meta name="author" content="M1ku_a12">
+  <meta name="theme-color" id="theme-color" content="#f7fafc">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" type="image/jpeg" href="favicon.jpg">
+  <script>
+    (() => {
+      const themeKey = 'm1ku-a12-theme';
+      let theme = null;
+      try {
+        const stored = localStorage.getItem(themeKey);
+        if (stored === 'light' || stored === 'dark') theme = stored;
+      } catch (error) {
+        // localStorage may be unavailable (for example, strict privacy settings).
+      }
+      if (!theme) {
+        theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.dataset.theme = theme;
+      const themeColor = document.getElementById('theme-color');
+      if (themeColor) themeColor.setAttribute('content', theme === 'dark' ? '#0f1417' : '#f7fafc');
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="talk-snapshot.js" defer></script>
+  <script src="assets/material.bundle.js" defer></script>
+  <script src="app.js" defer></script>
 </head>
 <body>
-    <main>
-        <h1>M1ku_a12/h1>
-        <p>1145141919810</p>
-    </main>
+  <a class="skip-link" href="#main-content">跳到主要内容</a>
+  <div class="backdrop" aria-hidden="true"></div>
+  <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" focusable="false">
+    <symbol id="icon-light_mode" viewBox="0 -960 960 960" fill="currentColor">
+      <path d="M338.5-338.5Q280-397 280-480t58.5-141.5Q397-680 480-680t141.5 58.5Q680-563 680-480t-58.5 141.5Q563-280 480-280t-141.5-58.5ZM80-440q-17 0-28.5-11.5T40-480q0-17 11.5-28.5T80-520h80q17 0 28.5 11.5T200-480q0 17-11.5 28.5T160-440H80Zm720 0q-17 0-28.5-11.5T760-480q0-17 11.5-28.5T800-520h80q17 0 28.5 11.5T920-480q0 17-11.5 28.5T880-440h-80ZM451.5-771.5Q440-783 440-800v-80q0-17 11.5-28.5T480-920q17 0 28.5 11.5T520-880v80q0 17-11.5 28.5T480-760q-17 0-28.5-11.5Zm0 720Q440-63 440-80v-80q0-17 11.5-28.5T480-200q17 0 28.5 11.5T520-160v80q0 17-11.5 28.5T480-40q-17 0-28.5-11.5ZM226-678l-43-42q-12-11-11.5-28t11.5-29q12-12 29-12t28 12l42 43q11 12 11 28t-11 28q-11 12-27.5 11.5T226-678Zm494 495-42-43q-11-12-11-28.5t11-27.5q11-12 27.5-11.5T734-282l43 42q12 11 11.5 28T777-183q-12 12-29 12t-28-12Zm-42-495q-12-11-11.5-27.5T678-734l42-43q11-12 28-11.5t29 11.5q12 12 12 29t-12 28l-43 42q-12 11-28 11t-28-11ZM183-183q-12-12-12-29t12-28l43-42q12-11 28.5-11t27.5 11q12 11 11.5 27.5T282-226l-42 43q-11 12-28 11.5T183-183Z"/>
+    </symbol>
+    <symbol id="icon-dark_mode" viewBox="0 -960 960 960" fill="currentColor">
+      <path d="M480-120q-151 0-255.5-104.5T120-480q0-138 90-239.5T440-838q13-2 23 3.5t16 14.5q6 9 6.5 21t-7.5 23q-17 26-25.5 55t-8.5 61q0 90 63 153t153 63q31 0 61.5-9t54.5-25q11-7 22.5-6.5T819-479q10 5 15.5 15t3.5 24q-14 138-117.5 229T480-120Z"/>
+    </symbol>
+    <symbol id="icon-auto_awesome" viewBox="0 -960 960 960" fill="currentColor">
+      <path d="m706-706-70-32q-6-3-8.5-8t-2.5-10q0-5 2.5-10t8.5-8l70-32 32-70q3-6 8-9t10-3q5 0 10 3t8 9l32 70 70 32q6 3 9 8t3 10q0 5-3 10t-9 8l-70 32-32 70q-3 6-8 8.5t-10 2.5q-5 0-10-2.5t-8-8.5l-32-70ZM260-380l-160-73q-9-4-13-11.5T83-480q0-8 4-15.5t13-11.5l160-73 73-160q4-9 11.5-13t15.5-4q8 0 15.5 4t11.5 13l73 160 160 73q9 4 13 11.5t4 15.5q0 8-4 15.5T620-453l-160 73-73 160q-4 9-11.5 13t-15.5 4q-8 0-15.5-4T333-220l-73-160Zm450 230-70-32q-6-3-9-8t-3-10q0-5 3-10t9-8l70-32 32-70q3-6 8-9t10-3q5 0 10 3t8 9l32 70 70 32q6 3 9 8t3 10q0 5-3 10t-9 8l-70 32-32 70q-3 6-8 9t-10 3q-5 0-10-3t-8-9l-32-70Z"/>
+    </symbol>
+    <symbol id="icon-android" viewBox="0 -960 960 960" fill="currentColor">
+      <path d="M40-240q10-105 64-191t139-140l-77-129q-9-14-4.5-30t18.5-24q14-9 30-5t24 18l80 133q38-16 79.5-24t86.5-8q45 0 86.5 8t79.5 24l80-133q8-14 24-18t30 5q14 8 18 24t-4 30l-77 129q85 54 139 140t64 191H40Zm680.5-151.5Q722-409 711-426t-27-22q-16-5-29 4t-15 26q-2 17 9 34t27.5 22.5Q693-356 706-365t14.5-26.5ZM284-362q16-5 27-22t9.5-34.5Q319-436 306-445t-29.5-3.5Q260-443 249-426t-9 34q2 17 15 26t29 4Z"/>
+    </symbol>
+    <symbol id="icon-devices" viewBox="0 -960 960 960" fill="currentColor">
+      <path d="M440-160H120q-17 0-28.5-11.5T80-200q0-17 11.5-28.5T120-240h320q17 0 28.5 11.5T480-200q0 17-11.5 28.5T440-160ZM200-280q-33 0-56.5-23.5T120-360v-360q0-33 23.5-56.5T200-800h560q33 0 56.5 23.5T840-720H620q-58 0-99 41t-41 99v260q0 17-11.5 28.5T440-280H200Zm420 120q-25 0-42.5-17.5T560-220v-360q0-25 17.5-42.5T620-640h200q25 0 42.5 17.5T880-580v360q0 25-17.5 42.5T820-160H620Zm100-300q13 0 21.5-9t8.5-21q0-13-8.5-21.5T720-520q-12 0-21 8.5t-9 21.5q0 12 9 21t21 9Z"/>
+    </symbol>
+    <symbol id="icon-open_in_new" viewBox="0 -960 960 960" fill="currentColor">
+      <path d="M200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h240q17 0 28.5 11.5T480-800q0 17-11.5 28.5T440-760H200v560h560v-240q0-17 11.5-28.5T800-480q17 0 28.5 11.5T840-440v240q0 33-23.5 56.5T760-120H200Zm560-584L416-360q-11 11-28 11t-28-11q-11-11-11-28t11-28l344-344H600q-17 0-28.5-11.5T560-800q0-17 11.5-28.5T600-840h200q17 0 28.5 11.5T840-800v200q0 17-11.5 28.5T800-560q-17 0-28.5-11.5T760-600v-104Z"/>
+    </symbol>
+    <symbol id="icon-sticky_note_2" viewBox="0 -960 960 960" fill="currentColor">
+      <path d="m560-200 200-200H600q-17 0-28.5 11.5T560-360v160Zm-360 80q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h560q33 0 56.5 23.5T840-760v367q0 16-6 30.5T817-337L623-143q-11 11-25.5 17t-30.5 6H200Zm120-280h120q17 0 28.5-11.5T480-440q0-17-11.5-28.5T440-480H320q-17 0-28.5 11.5T280-440q0 17 11.5 28.5T320-400Zm0-160h320q17 0 28.5-11.5T680-600q0-17-11.5-28.5T640-640H320q-17 0-28.5 11.5T280-600q0 17 11.5 28.5T320-560Z"/>
+    </symbol>
+    <symbol id="icon-alternate_email" viewBox="0 -960 960 960" fill="currentColor">
+      <path d="M480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480v58q0 59-40.5 100.5T740-280q-35 0-66-15t-52-43q-29 29-65.5 43.5T480-280q-83 0-141.5-58.5T280-480q0-83 58.5-141.5T480-680q83 0 141.5 58.5T680-480v58q0 26 17 44t43 18q26 0 43-18t17-44v-58q0-134-93-227t-227-93q-134 0-227 93t-93 227q0 134 93 227t227 93h160q17 0 28.5 11.5T680-120q0 17-11.5 28.5T640-80H480Zm85-315q35-35 35-85t-35-85q-35-35-85-35t-85 35q-35 35-35 85t35 85q35 35 85 35t85-35Z"/>
+    </symbol>
+    <symbol id="icon-forum" viewBox="0 -960 960 960" fill="currentColor">
+      <path d="M840-136q-8 0-15-3t-13-9l-92-92H320q-33 0-56.5-23.5T240-320v-40h440q33 0 56.5-23.5T760-440v-280h40q33 0 56.5 23.5T880-640v463q0 18-12 29.5T840-136ZM120-336q-16 0-28-11.5T80-377v-423q0-33 23.5-56.5T160-880h440q33 0 56.5 23.5T680-800v280q0 33-23.5 56.5T600-440H240l-92 92q-6 6-13 9t-15 3Z"/>
+    </symbol>
+    <symbol id="icon-play_arrow" viewBox="0 -960 960 960" fill="currentColor">
+      <path d="M320-273v-414q0-17 12-28.5t28-11.5q5 0 10.5 1.5T381-721l326 207q9 6 13.5 15t4.5 19q0 10-4.5 19T707-446L381-239q-5 3-10.5 4.5T360-233q-16 0-28-11.5T320-273Z"/>
+    </symbol>
+    <symbol id="icon-pause" viewBox="0 -960 960 960" fill="currentColor">
+      <path d="M640-200q-33 0-56.5-23.5T560-280v-400q0-33 23.5-56.5T640-760q33 0 56.5 23.5T720-680v400q0 33-23.5 56.5T640-200Zm-320 0q-33 0-56.5-23.5T240-280v-400q0-33 23.5-56.5T320-760q33 0 56.5 23.5T400-680v400q0 33-23.5 56.5T320-200Z"/>
+    </symbol>
+    <symbol id="icon-telegram" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+    </symbol>
+    <symbol id="icon-x" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/>
+    </symbol>
+    <symbol id="icon-github" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+    </symbol>
+  </svg>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#home" title="回到首页">
+        <img class="brand-avatar" src="touxiang.jpg" alt="" width="32" height="32">
+        <span class="brand-name">M1ku_a12</span>
+      </a>
+      <md-tabs id="main-tabs" class="main-tabs" aria-label="页面导航">
+        <md-primary-tab id="tab-home" active aria-controls="panel-home">首页</md-primary-tab>
+        <md-primary-tab id="tab-projects" aria-controls="panel-projects">项目展示</md-primary-tab>
+        <md-primary-tab id="tab-talk" aria-controls="panel-talk">碎碎念</md-primary-tab>
+        <md-primary-tab id="tab-contact" aria-controls="panel-contact">联系我</md-primary-tab>
+      </md-tabs>
+      <md-icon-button id="theme-toggle" class="theme-toggle" aria-label="切换到深色模式" title="切换到深色模式">
+        <svg class="icon theme-icon theme-icon--sun" viewBox="0 0 960 960" aria-hidden="true" focusable="false"><use href="#icon-light_mode"></use></svg>
+        <svg class="icon theme-icon theme-icon--moon" viewBox="0 0 960 960" aria-hidden="true" focusable="false"><use href="#icon-dark_mode"></use></svg>
+      </md-icon-button>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="panel" id="panel-home" role="tabpanel" aria-labelledby="tab-home">
+      <div class="hero">
+        <div class="profile-container">
+          <div class="avatar-frame">
+            <img class="avatar" src="touxiang.jpg" alt="M1ku_a12 的圆形头像" width="640" height="640" fetchpriority="high" decoding="async">
+          </div>
+          <span class="profile-name">M1ku_a12</span>
+        </div>
+        <div class="hero-copy">
+          <h1 lang="en">Hello, I'm <span class="hero-name">M1ku_a12.</span></h1>
+          <div class="hero-lead">
+            <p>这里是 M1ku_a12 的小天地</p>
+            <p>一个喜欢折腾设备、研究软件，也喜欢Vocaloid的人</p>
+            <p>这里放着我的项目、想法，以及一些碎碎念<span class="emoticon">(*/ω＼*)</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-projects" role="tabpanel" aria-labelledby="tab-projects" hidden>
+      <div class="section-head">
+        <span class="section-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 960 960" aria-hidden="true" focusable="false"><use href="#icon-auto_awesome"></use></svg></span>
+        <h2>依见 Widgets-for-Tianyi 系列</h2>
+      </div>
+      <div class="project-grid">
+        <article class="project-card project-card--android" aria-labelledby="project-android-title">
+          <div class="project-top">
+            <span class="project-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 960 960" aria-hidden="true" focusable="false"><use href="#icon-android"></use></svg></span>
+            <div class="project-title-wrap">
+              <h3 id="project-android-title">Android 版本</h3>
+              <p class="project-repo">m1ku-a12/Widgets-for-Tianyi</p>
+            </div>
+          </div>
+          <md-filled-button class="project-button" href="https://github.com/m1ku-a12/Widgets-for-Tianyi" target="_blank" aria-label="点击跳转项目：Android 版本（在新标签页打开）">
+            <svg slot="icon" class="icon" viewBox="0 0 960 960" aria-hidden="true" focusable="false"><use href="#icon-open_in_new"></use></svg>
+            点击跳转项目
+          </md-filled-button>
+        </article>
+        <article class="project-card project-card--harmony" aria-labelledby="project-harmony-title">
+          <div class="project-top">
+            <span class="project-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 960 960" aria-hidden="true" focusable="false"><use href="#icon-devices"></use></svg></span>
+            <div class="project-title-wrap">
+              <h3 id="project-harmony-title">Harmony OS（华为鸿蒙）版本</h3>
+              <p class="project-repo">m1ku-a12/Widgets-for-Tianyi-OHOS</p>
+            </div>
+          </div>
+          <md-filled-button class="project-button" href="https://github.com/m1ku-a12/Widgets-for-Tianyi-OHOS" target="_blank" aria-label="点击跳转项目：Harmony OS（华为鸿蒙）版本（在新标签页打开）">
+            <svg slot="icon" class="icon" viewBox="0 0 960 960" aria-hidden="true" focusable="false"><use href="#icon-open_in_new"></use></svg>
+            点击跳转项目
+          </md-filled-button>
+        </article>
+      </div>
+      <div class="project-note" role="note">
+        <span class="note-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 960 960" aria-hidden="true" focusable="false"><use href="#icon-auto_awesome"></use></svg></span>
+        <div class="note-copy">
+          <p>这些项目还处于正在开发状态。。<span class="emoticon">(´；ω；)</span> 欢迎反馈</p>
+          <p class="note-secondary">此项目使用过Ai辅助构建</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-talk" role="tabpanel" aria-labelledby="tab-talk" hidden>
+      <article class="talk-card" aria-labelledby="talk-title" aria-busy="false">
+        <header class="talk-header">
+          <span class="section-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 960 960" aria-hidden="true" focusable="false"><use href="#icon-sticky_note_2"></use></svg></span>
+          <h2 class="talk-title" id="talk-title"></h2>
+        </header>
+        <div class="talk-body" id="talk-body"></div>
+      </article>
+    </section>
+
+    <section class="panel" id="panel-contact" role="tabpanel" aria-labelledby="tab-contact" hidden>
+      <div class="section-head">
+        <span class="section-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 960 960" aria-hidden="true" focusable="false"><use href="#icon-alternate_email"></use></svg></span>
+        <h2>联系我</h2>
+      </div>
+      <div class="contact-grid">
+        <a class="contact-card" href="https://t.me/m1ku_a12" target="_blank" rel="noopener noreferrer">
+          <span class="contact-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-telegram"></use></svg></span>
+          <span class="contact-text">
+            <span class="contact-name">Telegram</span>
+            <span class="contact-handle">@m1ku_a12</span>
+          </span>
+          <span class="contact-open" aria-hidden="true"><svg class="icon" viewBox="0 0 960 960" aria-hidden="true" focusable="false"><use href="#icon-open_in_new"></use></svg></span>
+          <md-ripple></md-ripple>
+          <span class="visually-hidden">（在新标签页打开）</span>
+        </a>
+        <a class="contact-card" href="https://x.com/S_xc258" target="_blank" rel="noopener noreferrer">
+          <span class="contact-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-x"></use></svg></span>
+          <span class="contact-text">
+            <span class="contact-name">Twitter</span>
+            <span class="contact-handle">@S_xc258</span>
+          </span>
+          <span class="contact-open" aria-hidden="true"><svg class="icon" viewBox="0 0 960 960" aria-hidden="true" focusable="false"><use href="#icon-open_in_new"></use></svg></span>
+          <md-ripple></md-ripple>
+          <span class="visually-hidden">（在新标签页打开）</span>
+        </a>
+        <a class="contact-card" href="https://github.com/m1ku-a12" target="_blank" rel="noopener noreferrer">
+          <span class="contact-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-github"></use></svg></span>
+          <span class="contact-text">
+            <span class="contact-name">GitHub</span>
+            <span class="contact-handle">@m1ku-a12</span>
+          </span>
+          <span class="contact-open" aria-hidden="true"><svg class="icon" viewBox="0 0 960 960" aria-hidden="true" focusable="false"><use href="#icon-open_in_new"></use></svg></span>
+          <md-ripple></md-ripple>
+          <span class="visually-hidden">（在新标签页打开）</span>
+        </a>
+        <a class="contact-card" href="https://bbs.lty.fan/s/yqYAjX" target="_blank" rel="noopener noreferrer">
+          <span class="contact-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 960 960" aria-hidden="true" focusable="false"><use href="#icon-forum"></use></svg></span>
+          <span class="contact-text">
+            <span class="contact-name">V次元</span>
+            <span class="contact-handle">bbs.lty.fan/s/yqYAjX</span>
+          </span>
+          <span class="contact-open" aria-hidden="true"><svg class="icon" viewBox="0 0 960 960" aria-hidden="true" focusable="false"><use href="#icon-open_in_new"></use></svg></span>
+          <md-ripple></md-ripple>
+          <span class="visually-hidden">（在新标签页打开）</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <md-divider></md-divider>
+      <p class="footer-by">By M1ku_a12</p>
+      <p class="footer-note">图片与音频来源于网络 如果侵犯了你的权益请通过邮箱 <a href="mailto:m1ku_a12@163.com">m1ku_a12@163.com</a> 联系删除<span class="footer-heart">（有话好好说呜呜呜）</span></p>
+    </div>
+  </footer>
+
+  <md-fab id="bgm-toggle" class="bgm-fab" variant="secondary" label="BGM" aria-label="播放 BGM" title="播放 BGM" data-playing="false">
+    <svg slot="icon" class="icon bgm-icon bgm-icon--play" viewBox="0 0 960 960" aria-hidden="true" focusable="false"><use href="#icon-play_arrow"></use></svg>
+    <svg slot="icon" class="icon bgm-icon bgm-icon--pause" viewBox="0 0 960 960" aria-hidden="true" focusable="false"><use href="#icon-pause"></use></svg>
+  </md-fab>
+  <img class="mascot" src="youxiajiao.png" alt="" width="671" height="664" aria-hidden="true" decoding="async">
+  <audio id="bgm" src="bgm.m4s" loop preload="metadata"></audio>
 </body>
 </html>

@@ -1,0 +1,37 @@
+### 亮色模式（Light）
+
+* **Primary**（主色 / 实心按钮底）：`#006780`
+* **On Primary**（主色上的文字/图标）：`#ffffff`
+* **Primary Container**（主色容器 / 浅色高亮块）：`#b8eaff`
+* **On Primary Container**（主色容器上的文字）：`#001f29`
+* **Secondary**（次要强调色）：`#4c626b`
+* **On Secondary**（次要色上的文字）：`#ffffff`
+* **Secondary Container**（次要容器）：`#cfe6f1`
+* **Tertiary**（第三点缀色，偏紫蓝）：`#5b5b7e`
+* **Surface**（主背景 / 页面底）：`#f7fafc`
+* **On Surface**（正文 / 主图标）：`#181c1f`
+* **Surface Container Low**（低层级卡片/侧栏）：`#f1f5f7`
+* **Surface Container**（常规卡片/面板）：`#ebf0f3`
+* **Surface Container High**（高层级弹窗/悬浮块）：`#e5eaed`
+* **Outline**（边框 / 分割线强描边）：`#70787d`
+* **Outline Variant**（弱分割线 / 细描边）：`#bfc8cd`
+* **Error**（错误/危险提示）：`#ba1a1a`
+
+### 暗色模式（Dark）
+
+* **Primary**（主色 / 实心按钮底）：`#66ccff`
+* **On Primary**（主色上的文字/图标）：`#003545`
+* **Primary Container**（主色容器 / 深色高亮块）：`#004d61`
+* **On Primary Container**（主色容器上的文字）：`#b8eaff`
+* **Secondary**（次要强调色）：`#b4cad4`
+* **On Secondary**（次要色上的文字）：`#1e333c`
+* **Secondary Container**（次要容器）：`#354a53`
+* **Tertiary**（第三点缀色）：`#c4c3eb`
+* **Surface**（主背景 / 页面底）：`#0f1417`
+* **On Surface**（正文 / 主图标）：`#dfe3e6`
+* **Surface Container Low**（低层级卡片/侧栏）：`#171c20`
+* **Surface Container**（常规卡片/面板）：`#1b2125`
+* **Surface Container High**（高层级弹窗/悬浮块）：`#252c30`
+* **Outline**（边框 / 分割线强描边）：`#8a9297`
+* **Outline Variant**（弱分割线 / 细描边）：`#40484d`
+* **Error**（错误/危险提示）：`#ffb4ab`

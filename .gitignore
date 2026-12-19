@@ -1,0 +1,9 @@
+# Local build/test tooling and unused font source trees
+.build-tools/
+Google_Sans/
+Noto_Sans_SC/
+node_modules/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
